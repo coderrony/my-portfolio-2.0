@@ -1,8 +1,9 @@
-
 import { MetadataRoute } from 'next';
 
-// Replace with your actual domain
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.ronydas.dev';
+const BASE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || 'https://ronydas.dev';
+const isProduction =
+  !BASE_URL.includes('localhost') && BASE_URL.startsWith('https');
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -11,8 +12,14 @@ export default function robots(): MetadataRoute.Robots {
         userAgent: '*',
         allow: '/',
       },
+      {
+        userAgent: 'Googlebot',
+        allow: '/',
+      },
     ],
-    sitemap: `${BASE_URL}/sitemap.xml`,
-    host: BASE_URL,
+    ...(isProduction && {
+      sitemap: `${BASE_URL}/sitemap.xml`,
+      host: BASE_URL,
+    }),
   };
 }

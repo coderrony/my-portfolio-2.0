@@ -18,6 +18,7 @@ const badgeColors: Record<string, string> = {
   frontend: 'bg-blue-100 text-blue-700',
   backend: 'bg-green-100 text-green-700',
   fullstack: 'bg-purple-100 text-purple-700',
+  devops: 'bg-amber-100 text-amber-800',
 };
 
 const ProjectDetails: FC<ProjectDetailsProps> = ({ project, className }) => {
@@ -104,7 +105,7 @@ const ProjectDetails: FC<ProjectDetailsProps> = ({ project, className }) => {
                 d='M14 5l7 7m0 0l-7 7m7-7H3'
               />
             </svg>
-            Live live
+            Live
           </Link>
         )}
         {project.github && (

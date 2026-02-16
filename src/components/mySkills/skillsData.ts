@@ -1,39 +1,53 @@
-
 export const skillsData = [
   {
-    title: 'Expertise',
+    title: 'Cloud & DevOps',
+    skills: [
+      'AWS (EC2, VPC, IAM, S3, RDS)',
+      'Load Balancers',
+      'Docker',
+      'Nginx',
+      'Kubernetes',
+      'CI/CD',
+      'Terraform',
+    ],
+  },
+  {
+    title: 'Linux Administration',
+    skills: [
+      'Ubuntu Server',
+      'Shell Scripting (Bash)',
+      'User Access Control',
+    ],
+  },
+  {
+    title: 'Web Development',
     skills: [
       'TypeScript',
       'React',
       'Next.js',
       'Node.js',
-      'MongoDB',
-      'Python',
-      'Redis',
-      'Docker',
-      'WebSocket',
-      'Strapi',
-    ],
-  },
-  {
-    title: 'Comfortable',
-    skills: [
+      'Express',
+      'Python (Django/Flask)',
       'C++',
-      'Web Scripting',
-      'Firebase',
-      'Appwrite',
-      'Supabase',
-      'MySQL',
-      'DSA',
-      'Problem Solving',
     ],
   },
   {
-    title: 'Familiar',
-    skills: ['C', 'Linux', 'Pandas'],
+    title: 'Databases',
+    skills: [
+      'MongoDB',
+      'PostgreSQL',
+      'MySQL (Backup & Migration)',
+    ],
   },
   {
-    title: 'Tools',
-    skills: ['VS Code', 'Git', 'GitHub', 'Figma', 'Canva'],
+    title: 'Tools & Others',
+    skills: [
+      'Git',
+      'GitHub',
+      'VS Code',
+      'Redis',
+      'Socket.io',
+      'Prisma',
+    ],
   },
 ];

@@ -6,12 +6,14 @@ import { cn } from '@/lib/utils';
 import { AnimatedBeam } from '@/components/magicui/animated-beam';
 import Image from 'next/image';
 
-import typeScriptIcon from '@/assets/typescript.png';
+
 import nextjsSvg from '@/assets/nextjs-icon.svg';
-import reactSvg from '@/assets/react-js-icon.svg';
-import nodeJsSvg from '@/assets/nodejs-icon.svg';
 import dockerSvg from '@/assets/docker-icon.svg';
-import mongodbSvg from '@/assets/mongodb-icon.svg';
+
+import kubernetesSvg from '@/assets/kubernetes-icon.svg';
+import terraformSvg from '@/assets/terraform-icon.svg';
+import awsSvg from '@/assets/aws-icon.svg';
+import linuxSvg from '@/assets/linux-icon.svg';
 
 const Circle = forwardRef<
   HTMLDivElement,
@@ -50,25 +52,21 @@ export function HeaderAnimation() {
       <div className='flex size-full    flex-col items-stretch justify-between gap-5'>
         <div className='flex flex-row items-center justify-between'>
           <Circle ref={div1Ref} className='border-3 border-primary' >
-            <Image src={reactSvg} alt='React js' className='w-full h-full' />
+            <Image src={kubernetesSvg} alt='Kubernetes' className='w-full h-full' />
           </Circle>
 
           <Circle ref={div5Ref} className='border-3 border-primary' >
-            <Image src={nodeJsSvg} alt='NodeJs' className='w-full h-full' />
+            <Image src={linuxSvg} alt='Linux' className='w-full h-full' />
           </Circle>
         </div>
         <div className='flex flex-row items-center justify-between'>
           <Circle ref={div2Ref} className='border-3 border-primary'>
-            <Image
-              src={typeScriptIcon}
-              alt='typescript'
-              className='w-full h-full'
-            />
+            <Image src={dockerSvg}alt='Docker'className='w-full h-full' />
           </Circle>
 
-          <span className='hidden sm:block text-xs md:text-lg font-bold  drop-shadow text-white z-10'>
+          {/* <span className='hidden sm:block text-xs md:text-lg font-bold  drop-shadow text-white z-10'>
             Typescript
-          </span>
+          </span> */}
 
           <div
             ref={div4Ref}
@@ -79,20 +77,20 @@ export function HeaderAnimation() {
           </div>
 
 
-          <span className='hidden sm:block  text-xs md:text-lg font-bold text-white drop-shadow z-10'>
+          {/* <span className='hidden sm:block  text-xs md:text-lg font-bold text-white drop-shadow z-10'>
             Developer
-          </span>
+          </span> */}
 
           <Circle ref={div6Ref} className='border-3 border-primary'>
-            <Image src={nextjsSvg} alt='docker' className='w-full h-full' />
+            <Image src={terraformSvg} alt='Terraform' className='w-full h-full' />
           </Circle>
         </div>
         <div className='flex flex-row items-center justify-between'>
           <Circle ref={div3Ref} className='border-3 border-primary'>
-            <Image src={dockerSvg} alt='docker' className='w-full h-full' />
+             <Image src={awsSvg} alt='AWS' className='w-full h-full' />
           </Circle>
           <Circle ref={div7Ref} className='border-3 border-primary'>
-            <Image src={mongodbSvg} alt='docker' className='w-full h-full' />
+            <Image src={nextjsSvg} alt='Next.js' className='w-full h-full' />
           </Circle>
         </div>
       </div>

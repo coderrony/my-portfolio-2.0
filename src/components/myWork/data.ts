@@ -39,161 +39,201 @@ const data: ProjectType[] = [
     id: 1,
     category: 'fullstack',
     icon: fullStackIcon,
-    image: [fullstackTechBDT],
-    title: 'TechBDT.com (Full-Stack)',
-    slug: 'techbdtcom-fullstack',
-    desc: `🛒 TechBdt.com — Modern E-commerce Based on Dropshipping Platform TechBdt.com is a feature-rich e-commerce application built with Next.js and TypeScript, designed to support a seamless e-commerce business model. The platform focuses on performance, scalability, and user security.`,
-    live: 'https://www.techbdt.com/',
+    image: [ecomHubImg],
+    title: 'Booki11 Platform',
+    slug: 'booki11-platform',
+    desc: `Full-stack P2P cricket betting platform with real-time live scores and match updates. Built with TypeScript, Next.js 15, Express.js, PostgreSQL, Redis, Socket.IO, and AWS. Achieved 85% cost reduction through optimized background jobs.`,
+    live: 'https://booki11.com',
+    github: 'https://github.com/coderrony',
     content: `
-    
- **Key Features:**
+**Technologies:** TypeScript, Next.js 15, Express.js, PostgreSQL, Redis, Socket.IO, AWS
 
-- 🚀 Built with Next.js 14+ App Router and TypeScript for high performance and maintainability
-- ✅ Secure OTP-based phone verification for user account validation
-- 🔍 Product filtering, search, and category-based browsing
-- 🛍️ Smooth shopping experience with cart, checkout, and order tracking
-- 💡 Admin-ready structure for managing products, users, and orders
-- 📱 Fully responsive and optimized for all devices
+**Project Overview:**
+- Full-stack P2P cricket betting platform with real-time live scores and match updates
+- Automated bet settlement system with background jobs and Redis caching
+- P2P betting, wallet management, and coin trading with escrow protection
+- Admin dashboard for user management, manual settlement, and commission tracking
+- AWS deployment: EC2 (PM2), RDS PostgreSQL, ElastiCache Redis, Application Load Balancer
+- Achieved 85% cost reduction through optimized background jobs
+
+**Links:** [Booki11.com](https://booki11.com) • [Booki11 Partners](https://booki11partners.com)
     `,
   },
-
   {
     id: 2,
-    category: 'backend',
-    icon: backendIcon,
-    image: [mvcPattern],
-    title: 'Nodejs MVC Pattern (Backend)',
-    slug: 'nodejs-mvc-pattern-backend',
-    desc: 'This application is developed based on the MVC pattern, demonstrating how MVC works in practice. The entire application, including both the frontend and backend, is rendered on a Node.js server. It represents a bookstore where users—depending on their roles (admin or guest)—can add, delete, and update books. Additional features include adding books to a cart, wishlist, and more.',
-    video:"https://youtu.be/N4_nFQ81ZyU?si=g-DGPiLvfUa8i09u",
-    github:"https://github.com/coderrony/Node_Bookstore",
-    content:`
-    
-## Tech Stack
+    category: 'fullstack',
+    icon: fullStackIcon,
+    image: [fullstackTechBDT],
+    title: 'TechBDT.com',
+    slug: 'techbdtcom-fullstack',
+    desc: `Modern e-commerce application based on dropshipping. Built with TypeScript, Next.js, MongoDB, and headless UI. Features OTP verification and role-based authorization.`,
+    live: 'https://www.techbdt.com/',
+    content: `
+**Technologies:** TypeScript, Next.js, MongoDB, headless UI
 
-**Server:** Node, Express,ejs, TailwindCSS
-
-## Features
-- Add To Cart
-- Whitelist
-- Authentication 
-- Role Base Authorization
-    `
+**Project Overview:**
+- E-commerce application based on dropshipping
+- OTP verification for user account validation
+- Role-based authorization
+- Product filtering, search, and category-based browsing
+- Smooth shopping experience with cart, checkout, and order tracking
+- Fully responsive and optimized for all devices
+    `,
   },
   {
     id: 3,
     category: 'fullstack',
     icon: fullStackIcon,
-    image: [whatsappCloneImg],
-    title: 'Whatsapp Clone (Full-Stack)',
-    slug: 'whatsapp-clone-fullstack',
-    desc: `💬 WhatsApp Clone with Video Calls – MERN Stack & Socket.IO
-This project is based on the Udemy course "Build a WhatsApp Clone with Video Calls – MERN Stack & Socket.IO", which I have successfully completed. It replicates core features of WhatsApp, including real-time messaging and peer-to-peer video calling.`,
-    content: `        
-**Tech Stack:**
-- WebRTC for peer-to-peer video calling
-- JWT (JSON Web Tokens) for secure authentication
-- Authentication & secure chat handling
-- Full-stack development using the MERN stack (MongoDB, Express, React, Node.js)
-- Essential real-time app concepts
-`,
+    image: [supportMeImg],
+    title: 'Quiz Exam',
+    slug: 'quiz-exam-fullstack',
+    desc: `Application for managing and conducting quizzes. Assign tests to candidates by name and email, auto-generate or manually assign login credentials, answer questions and submit within a time limit, with auto-submission when time ends.`,
+    github: 'https://github.com/coderrony',
+    content: `
+**Technologies:** Next.js, Prisma, PostgreSQL, Next-Auth, Zod, React Hook Form
 
-    github: 'https://github.com/coderrony/whatsapp-clone',
+**Key Features:**
+- Assign tests to candidates by name and email
+- Auto-generate or manually assign login credentials
+- Answer questions and submit within a time limit
+- Auto-submission when time ends
+    `,
   },
   {
     id: 4,
-    category: 'fullstack',
-    icon: fullStackIcon,
-    image: [ecomHubImg],
-    title: 'Final assignment of LWS (Full-Stack)',
-    slug: 'final-assignment-of-lws-full-stack',
-    desc: `🚀 Exciting Milestone Achieved!
-I’ve successfully completed the final assignment of the Learn with Sumit – Reactive Accelerator program. This e-commerce project met all course requirements, and I went a step further by adding extra features to improve functionality and user experience. It was a challenging but highly rewarding journey!`,
-    live: 'https://ecom-hub-nine.vercel.app/en',
-    github:"https://github.com/coderrony/EcomHUB",
-    content:`
+    category: 'devops',
+    icon: backendIcon,
+    image: [mvcPattern],
+    title: 'DevOps & Infrastructure Deployment',
+    slug: 'devops-infrastructure-deployment',
+    desc: `Course and personal projects: Deployed Django app on AWS EC2 with Gunicorn and Nginx; configured VPC, subnets, and Security Groups; implemented Application Load Balancer for traffic management.`,
+    github: 'https://github.com/coderrony',
+    content: `
+**DevOps & Infrastructure Projects:**
 
-🌟 Key Features Implemented:
-1. User Authentication.
-2. OTP Verification:
-- Strengthened security with email OTP verification for user sign-up and password reset.
-3. E-Commerce Homepage:
-- Created a dynamic homepage showcasing SHOP BY CATEGORY, TRENDING PRODUCTS, and TOP NEW ARRIVALS—fetched directly from the database.
-4. Product Details, Cart, and Wishlist
-5. Search and Filter Functionality:
-- Implemented a robust search feature and sidebar filters for Categories, Price, Size, and Color.
-6. Order Checkout & Invoice Generation:
-- Integrated a smooth checkout process with form validation and PDF invoice generation that users can download and receive via email.
-7. Stock Management:
-- Real-time stock control preventing overselling, with logic to automatically release inventory if payments are incomplete.
-8. SEO & Internationalization:
-- Made the website SEO-friendly for better search engine visibility.
-- Enabled support for Bangla and English, providing a fully localized experience.
-    `
+1. **Django App Deployment**
+   - Deployed a Django application on AWS EC2 using Gunicorn and Nginx as a reverse proxy
+
+2. **AWS Networking & Security**
+   - Configured VPC, Public/Private subnets, and Security Groups for secure application hosting
+
+3. **Load Balancing**
+   - Implemented Application Load Balancer (ALB) to manage traffic
+    `,
   },
   {
-     id: 5,
-    category: 'frontend',
-    icon: frontendIcon,
-    image: [supportMeImg],
-    title: 'Shadcn UI & Zod (Fronted)',
-    slug: 'shadcn-ui-and-zod-fronted',
-    desc: `In this Shadcn UI course, I learned complex UI design, including calendar integration, form validation with Zod and react-hook-form, graph charts, dashboard design, and more. Although I completed the course in JavaScript, the final course project was intended to be done in TypeScript.`,
-    live: 'https://shadcn-ui-collection.vercel.app',
-    github:"https://github.com/coderrony/Shadcn-UI-Collection",
-  },
-  {
-     id: 6,
-    category: 'frontend',
-    icon: frontendIcon,
-    image: [movieDBImg],
-    title: 'MovieDB (Fronted)',
-    slug: 'moviedb-fronted',
-    desc: `I successfully completed all required tasks as outlined in the assignment and delivered a fully functional UI. While the course was completed in Nextjs, the final project was intended to be done in Javascript, showcasing best practices in scalable frontend development.`,
-    live: 'https://nextjs-movie-db-eight.vercel.app/en',
-    github:"https://github.com/coderrony/Nextjs_movie_DB",
-  },
-  {
-     id: 7,
-    category: 'frontend',
-    icon: frontendIcon,
-    image: [blogifyImg],
-    title: 'Blogify (Fronted)',
-    slug: 'blogify-fronted',
-    desc: `📝 Full-Featured Blog Application – Reactive Accelerator Assignment
-As part of the LWS Reactive Accelerator program, I built a fully functional blog application that includes all essential features expected from a modern content platform.`,
-    live: 'https://662cb448cd933ba38b0a3de8--cosmic-profiterole-c1eaa5.netlify.app',
-    github:"https://github.com/coderrony/React_Blogify",
-    content:`
- **Key Features:**
-- 🔄 Infinite scroll with sync and end-of-content message
-- 🔐 Authentication system with access & refresh token handling
-- ✍️ Create, edit, delete blogs with author-only access control
-- ❤️ Like, favorite, and comment functionality with login protection
-- 👤 Dynamic author profiles with avatar and bio updates
-- 🔍 Search modal using usePortal, powered by API
-- 📱 Fully responsive UI and error-handled state management
-- ⚙️ Follows complete REST API integration as per assignment specs
-    `
-  },
-  {
-    id: 8,
+    id: 5,
     category: 'fullstack',
     icon: fullStackIcon,
     image: [multiVendorImg],
-    title: '🛍️ Multi-Vendor E-commerce Platform – Built with Django',
-    slug: 'multi-vendor-e-commerce-platform-built-with-django-full-stack',
-    desc: `A scalable and feature-rich multi-vendor e-commerce application developed using Django. This platform allows multiple sellers to register, list their products, and manage orders independently, while customers can browse, search, and purchase from various vendors in a seamless shopping experience.`,
+    title: 'Multi-Vendor E-commerce – Django',
+    slug: 'multi-vendor-e-commerce-django',
+    desc: `Scalable multi-vendor e-commerce application. Multiple sellers can register, list products, and manage orders independently. Customers browse and purchase from various vendors seamlessly.`,
     live: 'https://elearningproject.pythonanywhere.com',
     github: 'https://github.com/coderrony/Multi_Vendor_Ecommerce',
-    content:`
- **Key Features:**
-- 🧾 Vendor-specific product & order management
-- 🔐 Secure authentication and role-based access
-- 🛒 Full shopping cart & checkout system
-- 📦 Order tracking and inventory control
-- 📊 Admin dashboard for platform oversight
-    `
-  }
+    content: `
+**Key Features:**
+- Vendor-specific product & order management
+- Secure authentication and role-based access
+- Full shopping cart & checkout system
+- Order tracking and inventory control
+- Admin dashboard for platform oversight
+    `,
+  },
+  {
+    id: 6,
+    category: 'fullstack',
+    icon: fullStackIcon,
+    image: [ecomHubImg],
+    title: 'EcomHUB – LWS Final Assignment',
+    slug: 'ecomhub-fullstack',
+    desc: `E-commerce project with OTP verification, dynamic homepage, search & filters, checkout with PDF invoice, stock management, and SEO with Bangla/English localization.`,
+    live: 'https://ecom-hub-nine.vercel.app/en',
+    github: 'https://github.com/coderrony/EcomHUB',
+    content: `
+**Key Features:**
+- User Authentication & OTP verification
+- Dynamic homepage (categories, trending, new arrivals)
+- Search and filter functionality
+- Order checkout & PDF invoice generation
+- Stock management with real-time control
+- SEO & Internationalization (Bangla/English)
+    `,
+  },
+  {
+    id: 7,
+    category: 'fullstack',
+    icon: fullStackIcon,
+    image: [whatsappCloneImg],
+    title: 'WhatsApp Clone (Full-Stack)',
+    slug: 'whatsapp-clone-fullstack',
+    desc: `Real-time messaging and peer-to-peer video calling using MERN stack and Socket.IO. WebRTC for video, JWT for authentication.`,
+    github: 'https://github.com/coderrony/whatsapp-clone',
+    content: `
+**Tech Stack:**
+- WebRTC for peer-to-peer video calling
+- JWT for secure authentication
+- MERN stack (MongoDB, Express, React, Node.js)
+- Socket.IO for real-time messaging
+    `,
+  },
+  {
+    id: 8,
+    category: 'backend',
+    icon: backendIcon,
+    image: [mvcPattern],
+    title: 'Node.js MVC Pattern (Backend)',
+    slug: 'nodejs-mvc-pattern-backend',
+    desc: 'Bookstore application demonstrating MVC pattern. Role-based access (admin/guest), add/delete/update books, cart, wishlist.',
+    video: 'https://youtu.be/N4_nFQ81ZyU?si=g-DGPiLvfUa8i09u',
+    github: 'https://github.com/coderrony/Node_Bookstore',
+    content: `
+**Tech Stack:** Node, Express, EJS, TailwindCSS
+
+**Features:**
+- Add to Cart, Wishlist
+- Authentication, Role-based Authorization
+    `,
+  },
+  {
+    id: 9,
+    category: 'frontend',
+    icon: frontendIcon,
+    image: [supportMeImg],
+    title: 'Shadcn UI & Zod (Frontend)',
+    slug: 'shadcn-ui-zod-frontend',
+    desc: `Complex UI design with calendar integration, form validation (Zod, react-hook-form), graph charts, and dashboard design.`,
+    live: 'https://shadcn-ui-collection.vercel.app',
+    github: 'https://github.com/coderrony/Shadcn-UI-Collection',
+  },
+  {
+    id: 10,
+    category: 'frontend',
+    icon: frontendIcon,
+    image: [movieDBImg],
+    title: 'MovieDB (Frontend)',
+    slug: 'moviedb-frontend',
+    desc: `Fully functional UI showcasing best practices in scalable frontend development with Next.js.`,
+    live: 'https://nextjs-movie-db-eight.vercel.app/en',
+    github: 'https://github.com/coderrony/Nextjs_movie_DB',
+  },
+  {
+    id: 11,
+    category: 'frontend',
+    icon: frontendIcon,
+    image: [blogifyImg],
+    title: 'Blogify (Frontend)',
+    slug: 'blogify-frontend',
+    desc: `Full-featured blog application with infinite scroll, authentication, create/edit/delete blogs, like/favorite/comment, and search.`,
+    live: 'https://662cb448cd933ba38b0a3de8--cosmic-profiterole-c1eaa5.netlify.app',
+    github: 'https://github.com/coderrony/React_Blogify',
+    content: `
+**Key Features:**
+- Infinite scroll, Authentication
+- Create, edit, delete blogs with author-only access
+- Like, favorite, comment functionality
+- Dynamic author profiles, Search modal
+    `,
+  },
 ];
 export default data;

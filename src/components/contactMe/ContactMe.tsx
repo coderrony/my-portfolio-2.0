@@ -1,8 +1,6 @@
 import { FC } from 'react';
-import { contactData } from './data';
+import { contactData, contactInfo } from './data';
 import Link from 'next/link';
-
-import { Mail } from 'lucide-react';
 
 interface ContactMeProps {
   className?: string;
@@ -11,7 +9,7 @@ interface ContactMeProps {
 const ContactMe: FC<ContactMeProps> = ({ className = '' }) => {
   return (
     <section
-      className={`py-15 md:py-25 bg-gradient-to-br from-white via-blue-50 to-primary/10 ${className}`}
+      className={`py-15 md:py-25 bg-gradient-to-br from-slate-50 via-white to-primary/5 ${className}`}
       id="contact"
     >
       <div className="container mx-auto px-4 flex flex-col items-center">
@@ -19,16 +17,37 @@ const ContactMe: FC<ContactMeProps> = ({ className = '' }) => {
           Get In Touch
         </h2>
         <p className="mb-8 text-center text-gray-600 max-w-xl">
-          Shoot me a message via any of the links below. I&apos;d love to connect!
+          Based in Chittagong, Bangladesh. Reach out via any platform below—I&apos;d love to connect!
         </p>
-        <div className="flex items-center gap-3 mb-8 px-6 py-3 bg-white/80 rounded-lg shadow border border-primary/20">
-          <Mail className="text-primary text-2xl" />
-          <Link
-            href={`mailto:${process.env.MY_EMAIL}`}
-            className="text-primary font-semibold hover:underline break-all"
-          >
-            {process.env.MY_EMAIL}
-          </Link>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8 w-full max-w-4xl">
+          {contactInfo.map((item) => (
+            <div
+              key={item.label}
+              className="flex items-center gap-3 px-4 py-3 bg-white rounded-xl shadow-md border border-slate-200/80 hover:shadow-lg transition-all"
+            >
+              <item.icon className="text-primary text-xl flex-shrink-0" />
+              <div className="min-w-0">
+                <p className="text-xs text-gray-500 font-medium">{item.label}</p>
+                {item.label === 'Email' ? (
+                  <Link
+                    href={`mailto:${item.value}`}
+                    className="text-primary font-semibold hover:underline break-all text-sm"
+                  >
+                    {item.value}
+                  </Link>
+                ) : item.label === 'Phone' ? (
+                  <Link
+                    href={`tel:${item.value.replace(/\s/g, '')}`}
+                    className="text-gray-800 font-semibold hover:text-primary text-sm"
+                  >
+                    {item.value}
+                  </Link>
+                ) : (
+                  <p className="text-gray-800 font-semibold text-sm">{item.value}</p>
+                )}
+              </div>
+            </div>
+          ))}
         </div>
         <div className="flex justify-center gap-8 flex-wrap">
           {contactData.map((item) => (

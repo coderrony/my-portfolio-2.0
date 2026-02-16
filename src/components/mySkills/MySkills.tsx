@@ -10,7 +10,7 @@ interface MySkillsProps {
 
 const MySkills: FC<MySkillsProps> = ({ className }) => {
   return (
-    <section id='mySkills' className="relative md:py-8 bg-white/80 overflow-hidden">
+    <section id='mySkills' className="relative md:py-8 bg-gradient-to-br from-slate-50/80 via-white to-primary/5 overflow-hidden">
       {/* Cool background: blurred gradient blobs */}
       <div className="absolute -top-32 -left-32 w-72 h-72 sm:w-96 sm:h-96 bg-gradient-to-br from-blue-400 via-purple-400 to-pink-400 opacity-30 rounded-full blur-3xl pointer-events-none z-0" />
       <div className="absolute bottom-0 right-0 w-52 h-52 sm:w-80 sm:h-80 bg-gradient-to-tr from-purple-300 via-blue-200 to-transparent opacity-40 rounded-full blur-2xl pointer-events-none z-0" />

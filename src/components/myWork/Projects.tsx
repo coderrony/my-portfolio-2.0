@@ -16,7 +16,7 @@ interface ProjectsProps {
 
 const Projects: FC<ProjectsProps> = ({ projects }) => {
   return (
-    <section className='w-full  py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6'>
+    <section className='w-full py-6 px-2 sm:px-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6'>
       <AnimatePresence mode='sync'>
         {projects.map(item => (
           <motion.div
@@ -84,7 +84,7 @@ const Projects: FC<ProjectsProps> = ({ projects }) => {
                         strokeLinejoin='round'
                       />
                     </svg>
-                    Live live
+                    Live
                   </Link>
                 )}
                 {item?.github && (
